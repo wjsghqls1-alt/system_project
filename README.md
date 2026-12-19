@@ -92,7 +92,7 @@ DB와 공유 메모리를 사용하지 않아 DB 트랜잭션·롤백은 적용�
 
 ## 시연 동영상
 
-- 최종 시연 동영상 링크: **제출 전 실제 URL로 교체**
+- 최종 시연 동영상 링크: (https://drive.google.com/file/d/114TGQSCDLk1wE5SfkI-cSqcZ-ZEiSyYM/view?usp=drive_link)
 
 
 ## 제출용 개인정보 처리
